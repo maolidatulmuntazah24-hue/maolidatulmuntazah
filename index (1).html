@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maolidatul Muntazah | Portofolio Web Design</title>
+<meta name="description" content="Portofolio Maolidatul Muntazah, mahasiswi Teknik Komputer UTDI yang mencari posisi Web Design.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#atas">Maolidatul Muntazah</a>
+  <nav aria-label="Navigasi utama">
+    <a href="#proyek">Proyek</a>
+    <a href="#pengalaman">Pengalaman</a>
+    <a href="#keterampilan">Keterampilan</a>
+    <a href="#sertifikat">Sertifikat</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+</header>
+
+<main id="atas">
+  <section class="hero wrap">
+    <div class="hero-text">
+      <p class="meta">Yogyakarta, Indonesia</p>
+      <h1>Maolidatul Muntazah</h1>
+      <p class="lead">Mahasiswi semester 6 Teknik Komputer di UTDI. Saya merancang tampilan situs web yang responsif dan mudah dipakai, dengan latar belakang kerja di bidang penjualan dan pencatatan transaksi.</p>
+      <p class="lead">Saya mencari posisi Web Design.</p>
+      <div class="cta">
+        <a class="btn primary" href="#proyek">Lihat proyek</a>
+        <a class="btn" href="#kontak">Hubungi saya</a>
+      </div>
+    </div>
+
+    <aside class="demo" aria-labelledby="demo-judul">
+      <p class="demo-label" id="demo-judul">Contoh interaktif: tampilan CatatKeu</p>
+      <div class="phone">
+        <div class="saldo">
+          <span>Saldo Anda</span>
+          <strong id="saldo">Rp 0</strong>
+        </div>
+        <div class="entry">
+          <label class="sr" for="ket">Keterangan</label>
+          <input id="ket" type="text" placeholder="Keterangan (misal: Makan siang)" autocomplete="off">
+          <div class="row">
+            <label class="sr" for="jml">Jumlah dalam rupiah</label>
+            <input id="jml" type="number" min="1" inputmode="numeric" placeholder="Jumlah (Rp)">
+            <button type="button" class="in" id="masuk">+ Masuk</button>
+            <button type="button" class="out" id="keluar">- Keluar</button>
+          </div>
+          <p class="error" id="galat" role="alert"></p>
+        </div>
+        <ul id="daftar" class="list"></ul>
+      </div>
+      <p class="demo-note">Ini simulasi di browser. Data hilang saat halaman dimuat ulang. Aplikasi aslinya menyimpan data di cloud.</p>
+    </aside>
+  </section>
+
+  <section id="proyek" class="wrap section">
+    <h2>Proyek</h2>
+
+    <article class="item">
+      <h3>CatatKeu: aplikasi web pencatat keuangan</h3>
+      <p class="meta">Proyek kelompok UTS, mata kuliah Teknologi Cloud</p>
+      <p>Aplikasi web sederhana berbasis cloud untuk membantu mahasiswa mencatat pemasukan (misalnya uang saku) dan pengeluaran (misalnya makan dan transportasi). Aplikasi menghitung saldo secara otomatis dan menyimpan data di cloud, sehingga pengguna dapat membukanya dari perangkat apa pun.</p>
+      <p><a href="https://6b030141e67cbc3d42d92a8a--loquacious-ganache-0e6355.netlify.app/" target="_blank" rel="noopener">Buka aplikasi di Netlify</a></p>
+    </article>
+
+    <article class="item">
+      <h3>Efisiensi energi listrik untuk mendukung ekosistem smart campus berbasis IoT di UTDI</h3>
+      <p class="meta">Proyek kelompok, mata kuliah Infrastruktur IoT. Dosen pengampu: Kuindra Indrianta, S.Kom., M.Kom.</p>
+      <p>Proyek ini membahas pemborosan energi pendingin ruangan (HVAC) dan lampu akibat kelalaian manusia, serta ruang kelas yang panas saat jam pertama. Rancangan sistem memakai mikrokontroler ESP32 dengan sensor daya PZEM-004T, sensor gerak PIR, pemancar inframerah untuk mengontrol AC, dan modul relay untuk lampu. Data dikirim lewat WiFi ke MQTT broker dan ditampilkan di dashboard.</p>
+      <p>Logika operasional: sistem membaca jadwal kelas dari API, menyalakan AC 30 menit sebelum kelas bila terdeteksi presensi awal, dan mematikan AC serta lampu bila tidak ada gerakan lebih dari 15 menit.</p>
+      <p class="meta">Anggota kelompok: Fikri Rahman, Muhammad Ikhwan, Patrick Dhimas E.Y., Maolidatul Muntazah.</p>
+    </article>
+  </section>
+
+  <section id="pengalaman" class="wrap section">
+    <h2>Pengalaman kerja</h2>
+    <ol class="timeline">
+      <li>
+        <p class="when">Agustus - November 2026</p>
+        <h3>Penjaga outlet dan kasir, Dimsum Narawi</h3>
+        <ul>
+          <li>Memproses transaksi dan pembayaran di outlet.</li>
+          <li>Mencatat penjualan harian di aplikasi kasir KASPRO.</li>
+        </ul>
+      </li>
+      <li>
+        <p class="when">Oktober - Desember 2025</p>
+        <h3>Kasir dan pelayan, Café Basa-Basi</h3>
+        <ul>
+          <li>Memasukkan pesanan ke sistem kasir (POS).</li>
+          <li>Memproses pembayaran tunai dan nontunai (QRIS, transfer).</li>
+        </ul>
+      </li>
+      <li>
+        <p class="when">Mei - Juli 2024</p>
+        <h3>Kasir dan pelayan, konter HP</h3>
+        <ul>
+          <li>Melayani penjualan perangkat, aksesoris, pulsa, dan paket data.</li>
+          <li>Mencatat transaksi harian dan merekap pemasukan.</li>
+          <li>Membantu pelanggan dengan kendala dasar perangkat, seperti pengaturan dan instalasi aplikasi.</li>
+        </ul>
+      </li>
+      <li>
+        <p class="when">Desember 2023 - April 2024</p>
+        <h3>Wirausaha makanan mandiri</h3>
+        <ul>
+          <li>Memasarkan produk lewat WhatsApp dan Instagram.</li>
+          <li>Menghitung biaya bahan dan menentukan harga jual.</li>
+          <li>Mengelola usaha dari produksi sampai penjualan, termasuk pencatatan keuangan.</li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+
+  <section id="keterampilan" class="wrap section">
+    <h2>Pendidikan dan keterampilan</h2>
+    <div class="two">
+      <div>
+        <h3>Pendidikan</h3>
+        <p>Universitas Teknologi Digital Indonesia (UTDI), Yogyakarta<br>S1 Teknik Komputer, IPK 3,30<br>Lulusan SMA jurusan IPA</p>
+      </div>
+      <div>
+        <h3>Teknis</h3>
+        <ul>
+          <li>Pencatatan data (Microsoft Excel, Word)</li>
+          <li>Pengoperasian sistem kasir (POS)</li>
+          <li>Dasar pemrograman HTML</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Nonteknis</h3>
+        <ul>
+          <li>Berhitung dan ketelitian data</li>
+          <li>Komunikasi dengan pelanggan</li>
+          <li>Public speaking</li>
+          <li>Mengetik</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="sertifikat" class="wrap section">
+    <h2>Sertifikat</h2>
+    <article class="item">
+      <h3>Peserta AWS Cloud Campus Class 2025: "Unlocking the Power of Cloud"</h3>
+      <p class="meta">Universitas Teknologi Digital Indonesia, 2 Oktober 2025. Penyelenggara: AWS dan Metrodata.</p>
+    </article>
+    <article class="item">
+      <h3>Peserta PESONA UTDI 2024</h3>
+      <p class="meta">17 - 19 September 2024. Dinyatakan lulus dengan kriteria Baik Sekali.</p>
+    </article>
+  </section>
+
+  <section id="kontak" class="wrap section">
+    <h2>Kontak</h2>
+    <p>Email: <a href="mailto:maolidatul.muntazah24@students.utdi.ac.id">maolidatul.muntazah24@students.utdi.ac.id</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/maolidatul-muntazah-202063454" target="_blank" rel="noopener">linkedin.com/in/maolidatul-muntazah-202063454</a></p>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>&copy; 2026 Maolidatul Muntazah</p>
+</footer>
+
+<script>
+(function () {
+  var data = [
+    { ket: 'Uang saku', jml: 500000, tipe: 'masuk' },
+    { ket: 'Makan siang', jml: 25000, tipe: 'keluar' }
+  ];
+  var rp = new Intl.NumberFormat('id-ID');
+  var saldoEl = document.getElementById('saldo');
+  var listEl = document.getElementById('daftar');
+  var ket = document.getElementById('ket');
+  var jml = document.getElementById('jml');
+  var galat = document.getElementById('galat');
+
+  function render() {
+    var saldo = 0;
+    listEl.textContent = '';
+    data.slice().reverse().forEach(function (d, i) {
+      var idx = data.length - 1 - i;
+      saldo += d.tipe === 'masuk' ? d.jml : -d.jml;
+      var li = document.createElement('li');
+      li.className = d.tipe;
+      var nama = document.createElement('span');
+      nama.textContent = d.ket;
+      var nilai = document.createElement('b');
+      nilai.textContent = (d.tipe === 'masuk' ? '+ Rp ' : '- Rp ') + rp.format(d.jml);
+      var hapus = document.createElement('button');
+      hapus.type = 'button';
+      hapus.className = 'del';
+      hapus.textContent = 'Hapus';
+      hapus.setAttribute('aria-label', 'Hapus catatan ' + d.ket);
+      hapus.addEventListener('click', function () { data.splice(idx, 1); render(); });
+      li.appendChild(nama); li.appendChild(nilai); li.appendChild(hapus);
+      listEl.appendChild(li);
+    });
+    saldoEl.textContent = (saldo < 0 ? '- Rp ' : 'Rp ') + rp.format(Math.abs(saldo));
+  }
+
+  function tambah(tipe) {
+    var nilai = Number(jml.value);
+    if (!ket.value.trim() || !(nilai > 0)) {
+      galat.textContent = 'Isi keterangan dan jumlah lebih dari 0.';
+      return;
+    }
+    galat.textContent = '';
+    data.push({ ket: ket.value.trim(), jml: Math.round(nilai), tipe: tipe });
+    ket.value = ''; jml.value = '';
+    render();
+  }
+
+  document.getElementById('masuk').addEventListener('click', function () { tambah('masuk'); });
+  document.getElementById('keluar').addEventListener('click', function () { tambah('keluar'); });
+  render();
+})();
+</script>
+</body>
+</html>
