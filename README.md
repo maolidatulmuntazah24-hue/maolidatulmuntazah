@@ -1,38 +1,22 @@
 # Portofolio Maolidatul Muntazah
 
-Situs portofolio statis (HTML, CSS, JavaScript) tanpa framework dan tanpa proses build.
+Situs portofolio saya sebagai mahasiswi semester 6 Teknik Komputer di Universitas Teknologi Digital Indonesia (UTDI), Yogyakarta. Saya sedang mencari posisi Web Design.
 
-## Struktur
+Situs: https://maolidatulmuntazah24-hue.github.io/maolidatulmuntazah/
 
-```
-index.html   halaman utama
-style.css    gaya tampilan (mendukung mode terang dan gelap)
-README.md    petunjuk ini
-```
+## Isi situs
 
-## Menjalankan di komputer
+- Proyek: CatatKeu (aplikasi web pencatat keuangan) dan proyek efisiensi energi smart campus berbasis IoT
+- Pengalaman kerja
+- Pendidikan dan keterampilan
+- Sertifikat
+- Kontak
 
-Buka `index.html` di browser. Tidak perlu instalasi.
+## Dibuat dengan
 
-## Mengunggah ke GitHub dan mengaktifkan GitHub Pages
+HTML, CSS, dan JavaScript.
 
-1. Buat repositori baru di GitHub, misalnya `portofolio`.
-2. Unggah ketiga file lewat tombol **Add file > Upload files**, atau lewat Git:
-   ```bash
-   git init
-   git add .
-   git commit -m "Tambah portofolio"
-   git branch -M main
-   git remote add origin https://github.com/USERNAME/portofolio.git
-   git push -u origin main
-   ```
-3. Buka **Settings > Pages**. Pada *Build and deployment*, pilih **Deploy from a branch**, cabang `main`, folder `/ (root)`, lalu simpan.
-4. Alamat situs muncul di halaman yang sama, biasanya `https://USERNAME.github.io/portofolio/`.
+## Kontak
 
-## Yang perlu dicek sebelum dipublikasikan
-
-- { perlu cek } Peran Maolidatul pada proyek CatatKeu dan proyek IoT. Halaman ini hanya menulis "proyek kelompok".
-- { perlu cek } Tautan Netlify CatatKeu masih aktif.
-- { perlu cek } Nilai hasil pada poster IoT (angka konsumsi energi). Angka tidak dicantumkan karena tidak terbaca jelas di PDF dan merupakan hasil yang diharapkan, bukan hasil pengukuran.
-- Penulisan "WatsApp" di CV sudah diperbaiki menjadi "WhatsApp".
-- Gambar sertifikat dan poster belum disertakan. Untuk menambahkannya, simpan di folder `assets/` lalu tambahkan tag `<img>` dengan atribut `alt`.
+- Email: maolidatul.muntazah24@students.utdi.ac.id
+- LinkedIn: https://www.linkedin.com/in/maolidatul-muntazah-202063454
